@@ -1,0 +1,13 @@
+Welcome to the Inventory-Management-System-witn-SQL-Python- wiki!
+
+The Inventory Management System begins by setting up the necessary database structure using SQLite. When the system is first initialized, it checks if the required tables—products, inventory, and sales—exist in the database. If not, these tables are automatically created. The products table holds details about each product, including its name, quantity, and price. The inventory table is designed to track the stock levels of each product, while the sales table records all sales transactions, linking them back to the specific products.
+
+Once the database is set up, the user interacts with the system through a graphical user interface (GUI) built with Tkinter. The GUI is designed to be intuitive and user-friendly, allowing the user to navigate between different functions seamlessly. The main interface typically includes options to add new products, update existing product information, delete products, view the current inventory levels, and record sales.
+
+When adding a new product, the user inputs the product details—such as name, initial quantity, and price—into the system. This data is then stored in the products table, and the corresponding inventory data is updated. The system also provides functionality for updating product details or stock levels as needed. For instance, if a new shipment of a product arrives, the user can easily increase the quantity in the inventory.
+
+The sales recording function is another key aspect of the system. When a sale is made, the user records the transaction in the system by selecting the product, entering the quantity sold, and specifying the sale date. This information is stored in the sales table, and the inventory levels are automatically adjusted to reflect the reduced stock.
+
+Throughout the process, the SQLite database ensures that all data is stored securely and efficiently, allowing for easy retrieval and modification of records. The system’s design ensures data integrity by enforcing relationships between tables, such as linking sales records to the correct products. Additionally, the system can be extended with features like reporting, where users can generate reports on sales trends, inventory status, and more.
+
+Overall, the project flow involves initializing the database, interacting with the GUI to manage products and inventory, recording sales, and ensuring that the data is consistently and accurately maintained. This flow allows users to efficiently manage their inventory, ensuring they have the right stock levels to meet customer demand and track their business performance effectively.
